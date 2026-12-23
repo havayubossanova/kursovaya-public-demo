@@ -1,0 +1,10 @@
+title = "Training Gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "training-placeholder"
+description = "Detection of a synthetic training value"
+regex = '''TRAINING_MARKER_DO_NOT_USE_2026'''
+keywords = ["TRAINING_MARKER_DO_NOT_USE_2026"]
